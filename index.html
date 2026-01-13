@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>智控防火监控 Web 终端 (安全加密版)</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/paho-mqtt/1.0.1/mqttws31.min.js" type="text/javascript"></script>
+    <style>
+        :root { --bg-color: #0F172A; --card-bg: #1E293B; --text-main: #CBD5E1; --accent: #38BDF8; --danger: #E11D48; --safe: #064E3B; }
+        body { background-color: var(--bg-color); color: var(--text-main); font-family: 'Microsoft YaHei', sans-serif; margin: 0; padding: 20px; display: flex; flex-direction: column; align-items: center; }
+        #alert-banner { width: 100%; max-width: 850px; height: 60px; line-height: 60px; text-align: center; border-radius: 10px; font-weight: bold; font-size: 1.4rem; margin-bottom: 20px; background-color: #334155; transition: 0.5s; }
+        .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; width: 100%; max-width: 850px; }
+        .card { background-color: var(--card-bg); border: 1px solid #334155; border-radius: 15px; padding: 25px; text-align: center; }
+        .card h3 { margin: 0; color: var(--accent); font-size: 1.1rem; text-align: left; }
+        .value { font-size: 3.5rem; margin: 20px 0; color: #2DD4BF; font-family: 'Segoe UI', Consolas, monospace; }
+        .threshold { font-size: 0.9rem; color: #64748B; text-align: right; }
+        .control-panel { margin-top: 30px; width: 100%; max-width: 850px; background-color: var(--card-bg); border-radius: 15px; padding: 25px; display: flex; justify-content: space-between; align-items: center; box-sizing: border-box; border: 1px solid #334155; }
+        #btn-alarm { padding: 15px 40px; border-radius: 8px; border: none; font-weight: bold; cursor: pointer; transition: 0.3s; font-size: 1.1rem; background-color: #334155; color: white; }
+        .bad-card { background-color: #450A0A !important; border-color: var(--danger) !important; box-shadow: 0 0 15px var(--danger); }
+    </style>
+</head>
+<body>
+
+    <div id="alert-banner">🔒 正在建立 SSL 安全连接...</div>
+
+    <div class="grid">
+        <div class="card" id="card-temp">
+            <h3>环境温度</h3>
+            <div class="value" id="val-temp">0.0</div>
+            <div class="threshold">阈值: >35.0 °C</div>
+        </div>
+        <div class="card" id="card-humi">
+            <h3>环境湿度</h3>
+            <div class="value" id="val-humi">0.0</div>
+            <div class="threshold">正常范围: 20-80 %</div>
+        </div>
+        <div class="card" id="card-smoke">
+            <h3>烟雾浓度</h3>
+            <div class="value" id="val-smoke">0</div>
+            <div class="threshold">警报: >5000 ppm</div>
+        </div>
+        <div class="card" id="card-co">
+            <h3>CO 浓度</h3>
+            <div class="value" id="val-co">0</div>
+            <div class="threshold">警报: >11000 ppm</div>
+        </div>
+    </div>
+
+    <div class="control-panel">
+        <div id="status-text">🌀 风扇: -- | 💡 灯光: --</div>
+        <button id="btn-alarm" onclick="toggleAlarm()">远程启动警报</button>
+    </div>
+
+<script>
+    const MQTT_HOST = "h62de3fa.ala.cn-hangzhou.emqxsl.cn";
+    const MQTT_PORT = 8084;
+    const MQTT_USER = "417987782";
+    const MQTT_PASS = "zx7823yxd";
+    // 建议 Web 端 ID 稍微区分一下，防止和 Qt 互相踢下线
+    const MQTT_ID = "web_terminal_" + Math.floor(Math.random() * 1000); 
+
+    let isAlarming = false;
+    let client = new Paho.MQTT.Client(MQTT_HOST, MQTT_PORT, "/mqtt", MQTT_ID);
+
+    client.onConnectionLost = (resp) => {
+        document.getElementById('alert-banner').innerHTML = "❌ 连接已断开，正在自动重连...";
+        document.getElementById('alert-banner').style.backgroundColor = "#450A0A";
+        setTimeout(startConnect, 3000);
+    };
+
+    client.onMessageArrived = (msg) => {
+        let payload;
+        try {
+            // 1. 清理并解析 JSON
+            let cleanStr = msg.payloadString.replace(/[\x00-\x1F\x7F]/g, "");
+            payload = JSON.parse(cleanStr);
+            console.log("收到数据:", payload);
+        } catch (e) {
+            console.error("JSON解析失败:", e);
+            return;
+        }
+
+        // 处理掉线状态
+        if(payload.status === "offline") {
+            document.getElementById('alert-banner').innerHTML = "❌ 单片机已离线";
+            document.getElementById('alert-banner').style.backgroundColor = "#454545";
+            return;
+        }
+
+        // 2. 解析传感器数据 (data 字段)
+        if(payload.data) {
+            let dataObj = {};
+            payload.data.split(',').forEach(p => {
+                let kv = p.split('=');
+                if(kv.length === 2) dataObj[kv[0]] = kv[1];
+            });
+
+            // 更新 UI 数字
+            let t = parseFloat(dataObj["温度"]) || 0;
+            let h = parseFloat(dataObj["湿度"]) || 0;
+            let s = parseInt(dataObj["烟雾值"]) || 0;
+            let c = parseInt(dataObj["CO值"]) || 0;
+            
+            document.getElementById('val-temp').innerHTML = t.toFixed(1);
+            document.getElementById('val-humi').innerHTML = h.toFixed(0);
+            document.getElementById('val-smoke').innerHTML = s;
+            document.getElementById('val-co').innerHTML = c;
+            document.getElementById('status-text').innerHTML = `🌀 风扇: ${dataObj["风扇"] || "--"} | 💡 灯光: ${dataObj["灯光"] || "--"}`;
+
+            // 报警变色逻辑
+            let errors = [];
+            if(t >= 35.0) { document.getElementById('card-temp').classList.add('bad-card'); errors.push("高温"); } 
+            else document.getElementById('card-temp').classList.remove('bad-card');
+            
+            if(s >= 5000) { document.getElementById('card-smoke').classList.add('bad-card'); errors.push("烟雾"); }
+            else document.getElementById('card-smoke').classList.remove('bad-card');
+
+            if(c >= 11000) { document.getElementById('card-co').classList.add('bad-card'); errors.push("CO超标"); }
+            else document.getElementById('card-co').classList.remove('bad-card');
+
+            let banner = document.getElementById('alert-banner');
+            if(errors.length > 0) {
+                banner.innerHTML = "⚠️ 警报: " + errors.join(" ") + " !";
+                banner.style.backgroundColor = "#B91C1C";
+            } else {
+                banner.innerHTML = "✅ 系统运行正常 - 监控中";
+                banner.style.backgroundColor = "#064E3B";
+            }
+        }
+    };
+
+    function startConnect() {
+        console.log("正在尝试 SSL 连接...");
+        client.connect({
+            onSuccess: () => {
+                console.log("✅ 连接成功");
+                document.getElementById('alert-banner').innerHTML = "✅ 云端已连接，等待设备数据...";
+                document.getElementById('alert-banner').style.backgroundColor = "#1E293B";
+                client.subscribe("mqtt_001"); 
+            },
+            onFailure: (e) => {
+                console.error("❌ 连接失败:", e);
+                document.getElementById('alert-banner').innerHTML = "❌ 连接失败: " + e.errorMessage;
+            },
+            userName: MQTT_USER,
+            password: MQTT_PASS,
+            useSSL: true,
+            timeout: 10,
+            keepAliveInterval: 60
+        });
+    }
+
+    function toggleAlarm() {
+        isAlarming = !isAlarming;
+        let cmd = JSON.stringify({ cmd: "alarm", state: isAlarming ? 1 : 0 });
+        let message = new Paho.MQTT.Message(cmd);
+        message.destinationName = "mqtt_control"; 
+        client.send(message);
+
+        let btn = document.getElementById('btn-alarm');
+        btn.innerHTML = isAlarming ? "停止警报" : "远程启动警报";
+        btn.style.backgroundColor = isAlarming ? "#E11D48" : "#334155";
+    }
+
+    startConnect();
+</script>
+</body>
+</html>

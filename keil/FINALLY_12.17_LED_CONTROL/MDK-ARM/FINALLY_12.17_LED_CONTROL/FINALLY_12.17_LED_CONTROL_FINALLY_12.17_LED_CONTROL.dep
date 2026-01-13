@@ -1,0 +1,1663 @@
+Dependencies for Project 'FINALLY_12.17_LED_CONTROL', Target 'FINALLY_12.17_LED_CONTROL': (DO NOT MODIFY !)
+CompilerVersion: 6160000::V6.16::ARMCLANG
+F (startup_stm32u575xx.s)(0x695DFC1F)(--target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -masm=auto -c-gdwarf-4 -Wa,armasm,--pd,"__MICROLIB SETA 1" -I ../Core/Inc-I./RTE/_FINALLY_12.17_LED_CONTROL-ID:/keil/ARM/CMSIS/5.8.0/CMSIS/Core/Include-ID:/keil/Keil/STM32U5xx_DFP/2.1.0/Drivers/CMSIS/Device/ST/STM32U5xx/Include-Wa,armasm,--pd,"__UVISION_VERSION SETA 536" -Wa,armasm,--pd,"_RTE_ SETA 1" -Wa,armasm,--pd,"STM32U575xx SETA 1" -Wa,armasm,--pd,"_RTE_ SETA 1"-o finally_12.17_led_control/startup_stm32u575xx.o)
+F (..\..\..\25072_MCU\ESP_03_01 11.24\Core\Src\sht20.c)(0x6959C0F9)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32U5xx/Include -I ../Drivers/CMSIS/Include -I ../Middlewares/Third_Party/FreeRTOS/Source/include/ -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM33_NTZ/non_secure/ -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/ -I ../Middlewares/Third_Party/CMSIS/RTOS2/Include/-I./RTE/_FINALLY_12.17_LED_CONTROL-ID:/keil/ARM/CMSIS/5.8.0/CMSIS/Core/Include-ID:/keil/Keil/STM32U5xx_DFP/2.1.0/Drivers/CMSIS/Device/ST/STM32U5xx/Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32U575xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32U575xx-o finally_12.17_led_control/sht20.o -MD)
+I (..\Core\Inc\sht20.h)(0x6959C0F9)
+I (D:\keil\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\Core\Inc\main.h)(0x695F23B9)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal.h)(0x691AC264)
+I (..\Core\Inc\stm32u5xx_hal_conf.h)(0x695DFB8D)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_rcc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_def.h)(0x691AC264)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\stm32u5xx.h)(0x691AC261)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\stm32u575xx.h)(0x691AC261)
+I (..\Drivers\CMSIS\Include\core_cm33.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_version.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_compiler.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_armclang.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (D:\keil\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\Drivers\CMSIS\Include\mpu_armv8.h)(0x691AC264)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\system_stm32u5xx.h)(0x691AC261)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+I (D:\keil\ARM\ARMCLANG\include\math.h)(0x603507CA)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_rcc_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_gpio.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_gpio_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_icache.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_dma.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_dma_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_cortex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_adc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_ll_adc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_adc_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_flash.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_flash_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_i2c.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_i2c_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_pwr.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_pwr_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_tim.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_tim_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_uart.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_uart_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_exti.h)(0x691AC264)
+I (..\Core\Inc\gpio.h)(0x694206F6)
+I (..\Core\Inc\i2c.h)(0x694206F8)
+I (..\Core\Inc\usart.h)(0x694206F8)
+I (D:\keil\ARM\ARMCLANG\include\stdio.h)(0x603507D4)
+I (..\Middlewares\Third_Party\CMSIS\RTOS2\Include\cmsis_os2.h)(0x69323444)
+F (..\Core\Src\wifi.c)(0x695F1BF6)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32U5xx/Include -I ../Drivers/CMSIS/Include -I ../Middlewares/Third_Party/FreeRTOS/Source/include/ -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM33_NTZ/non_secure/ -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/ -I ../Middlewares/Third_Party/CMSIS/RTOS2/Include/-I./RTE/_FINALLY_12.17_LED_CONTROL-ID:/keil/ARM/CMSIS/5.8.0/CMSIS/Core/Include-ID:/keil/Keil/STM32U5xx_DFP/2.1.0/Drivers/CMSIS/Device/ST/STM32U5xx/Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32U575xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32U575xx-o finally_12.17_led_control/wifi.o -MD)
+I (..\Core\Inc\wifi.h)(0x695F170E)
+I (..\Core\Inc\main.h)(0x695F23B9)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal.h)(0x691AC264)
+I (..\Core\Inc\stm32u5xx_hal_conf.h)(0x695DFB8D)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_rcc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_def.h)(0x691AC264)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\stm32u5xx.h)(0x691AC261)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\stm32u575xx.h)(0x691AC261)
+I (..\Drivers\CMSIS\Include\core_cm33.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\Drivers\CMSIS\Include\cmsis_version.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_compiler.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_armclang.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (D:\keil\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\Drivers\CMSIS\Include\mpu_armv8.h)(0x691AC264)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\system_stm32u5xx.h)(0x691AC261)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+I (D:\keil\ARM\ARMCLANG\include\math.h)(0x603507CA)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_rcc_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_gpio.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_gpio_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_icache.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_dma.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_dma_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_cortex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_adc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_ll_adc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_adc_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_flash.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_flash_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_i2c.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_i2c_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_pwr.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_pwr_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_tim.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_tim_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_uart.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_uart_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_exti.h)(0x691AC264)
+I (..\Core\Inc\usart.h)(0x694206F8)
+I (D:\keil\ARM\ARMCLANG\include\stdbool.h)(0x603507CA)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\FreeRTOS.h)(0x69323445)
+I (..\Core\Inc\FreeRTOSConfig.h)(0x6959FCF4)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\projdefs.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\portable.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\deprecated_definitions.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\portable\GCC\ARM_CM33_NTZ\non_secure\portmacro.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\mpu_wrappers.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\task.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\list.h)(0x69323445)
+I (..\Middlewares\Third_Party\CMSIS\RTOS2\Include\cmsis_os2.h)(0x69323444)
+I (..\Core\Inc\SHT20.h)(0x6959C0F9)
+I (..\Core\Inc\gpio.h)(0x694206F6)
+I (..\Core\Inc\i2c.h)(0x694206F8)
+I (D:\keil\ARM\ARMCLANG\include\stdio.h)(0x603507D4)
+I (D:\keil\ARM\ARMCLANG\include\string.h)(0x603507D0)
+F (../Core/Src/main.c)(0x695DFB8D)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32U5xx/Include -I ../Drivers/CMSIS/Include -I ../Middlewares/Third_Party/FreeRTOS/Source/include/ -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM33_NTZ/non_secure/ -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/ -I ../Middlewares/Third_Party/CMSIS/RTOS2/Include/-I./RTE/_FINALLY_12.17_LED_CONTROL-ID:/keil/ARM/CMSIS/5.8.0/CMSIS/Core/Include-ID:/keil/Keil/STM32U5xx_DFP/2.1.0/Drivers/CMSIS/Device/ST/STM32U5xx/Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32U575xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32U575xx-o finally_12.17_led_control/main.o -MD)
+I (..\Core\Inc\main.h)(0x695F23B9)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal.h)(0x691AC264)
+I (..\Core\Inc\stm32u5xx_hal_conf.h)(0x695DFB8D)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_rcc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_def.h)(0x691AC264)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\stm32u5xx.h)(0x691AC261)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\stm32u575xx.h)(0x691AC261)
+I (..\Drivers\CMSIS\Include\core_cm33.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\Drivers\CMSIS\Include\cmsis_version.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_compiler.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_armclang.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (D:\keil\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\Drivers\CMSIS\Include\mpu_armv8.h)(0x691AC264)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\system_stm32u5xx.h)(0x691AC261)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+I (D:\keil\ARM\ARMCLANG\include\math.h)(0x603507CA)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_rcc_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_gpio.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_gpio_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_icache.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_dma.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_dma_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_cortex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_adc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_ll_adc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_adc_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_flash.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_flash_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_i2c.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_i2c_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_pwr.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_pwr_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_tim.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_tim_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_uart.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_uart_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_exti.h)(0x691AC264)
+I (..\Middlewares\Third_Party\CMSIS\RTOS2\Include\cmsis_os2.h)(0x69323444)
+I (..\Core\Inc\adc.h)(0x695DFB8C)
+I (..\Core\Inc\i2c.h)(0x694206F8)
+I (..\Core\Inc\icache.h)(0x694206F8)
+I (..\Core\Inc\usart.h)(0x694206F8)
+I (..\Core\Inc\gpio.h)(0x694206F6)
+I (D:\keil\ARM\ARMCLANG\include\stdio.h)(0x603507D4)
+F (../Core/Src/gpio.c)(0x695DFB8A)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32U5xx/Include -I ../Drivers/CMSIS/Include -I ../Middlewares/Third_Party/FreeRTOS/Source/include/ -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM33_NTZ/non_secure/ -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/ -I ../Middlewares/Third_Party/CMSIS/RTOS2/Include/-I./RTE/_FINALLY_12.17_LED_CONTROL-ID:/keil/ARM/CMSIS/5.8.0/CMSIS/Core/Include-ID:/keil/Keil/STM32U5xx_DFP/2.1.0/Drivers/CMSIS/Device/ST/STM32U5xx/Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32U575xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32U575xx-o finally_12.17_led_control/gpio.o -MD)
+I (..\Core\Inc\gpio.h)(0x694206F6)
+I (..\Core\Inc\main.h)(0x695F23B9)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal.h)(0x691AC264)
+I (..\Core\Inc\stm32u5xx_hal_conf.h)(0x695DFB8D)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_rcc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_def.h)(0x691AC264)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\stm32u5xx.h)(0x691AC261)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\stm32u575xx.h)(0x691AC261)
+I (..\Drivers\CMSIS\Include\core_cm33.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\Drivers\CMSIS\Include\cmsis_version.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_compiler.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_armclang.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (D:\keil\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\Drivers\CMSIS\Include\mpu_armv8.h)(0x691AC264)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\system_stm32u5xx.h)(0x691AC261)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+I (D:\keil\ARM\ARMCLANG\include\math.h)(0x603507CA)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_rcc_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_gpio.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_gpio_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_icache.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_dma.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_dma_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_cortex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_adc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_ll_adc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_adc_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_flash.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_flash_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_i2c.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_i2c_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_pwr.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_pwr_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_tim.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_tim_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_uart.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_uart_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_exti.h)(0x691AC264)
+F (../Core/Src/app_freertos.c)(0x6965BCFA)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32U5xx/Include -I ../Drivers/CMSIS/Include -I ../Middlewares/Third_Party/FreeRTOS/Source/include/ -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM33_NTZ/non_secure/ -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/ -I ../Middlewares/Third_Party/CMSIS/RTOS2/Include/-I./RTE/_FINALLY_12.17_LED_CONTROL-ID:/keil/ARM/CMSIS/5.8.0/CMSIS/Core/Include-ID:/keil/Keil/STM32U5xx_DFP/2.1.0/Drivers/CMSIS/Device/ST/STM32U5xx/Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32U575xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32U575xx-o finally_12.17_led_control/app_freertos.o -MD)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\FreeRTOS.h)(0x69323445)
+I (D:\keil\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+I (D:\keil\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\Core\Inc\FreeRTOSConfig.h)(0x6959FCF4)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\projdefs.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\portable.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\deprecated_definitions.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\portable\GCC\ARM_CM33_NTZ\non_secure\portmacro.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\mpu_wrappers.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\task.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\list.h)(0x69323445)
+I (..\Core\Inc\main.h)(0x695F23B9)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal.h)(0x691AC264)
+I (..\Core\Inc\stm32u5xx_hal_conf.h)(0x695DFB8D)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_rcc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_def.h)(0x691AC264)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\stm32u5xx.h)(0x691AC261)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\stm32u575xx.h)(0x691AC261)
+I (..\Drivers\CMSIS\Include\core_cm33.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_version.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_compiler.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_armclang.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (D:\keil\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\Drivers\CMSIS\Include\mpu_armv8.h)(0x691AC264)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\system_stm32u5xx.h)(0x691AC261)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\math.h)(0x603507CA)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_rcc_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_gpio.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_gpio_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_icache.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_dma.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_dma_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_cortex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_adc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_ll_adc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_adc_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_flash.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_flash_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_i2c.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_i2c_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_pwr.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_pwr_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_tim.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_tim_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_uart.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_uart_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_exti.h)(0x691AC264)
+I (..\Core\Inc\sht20.h)(0x6959C0F9)
+I (..\Core\Inc\gpio.h)(0x694206F6)
+I (..\Core\Inc\i2c.h)(0x694206F8)
+I (..\Core\Inc\usart.h)(0x694206F8)
+I (D:\keil\ARM\ARMCLANG\include\stdio.h)(0x603507D4)
+I (..\Middlewares\Third_Party\CMSIS\RTOS2\Include\cmsis_os2.h)(0x69323444)
+I (..\Core\Inc\wifi.h)(0x695F170E)
+I (D:\keil\ARM\ARMCLANG\include\stdbool.h)(0x603507CA)
+I (D:\keil\ARM\ARMCLANG\include\string.h)(0x603507D0)
+F (../Core/Src/adc.c)(0x695DFB8C)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32U5xx/Include -I ../Drivers/CMSIS/Include -I ../Middlewares/Third_Party/FreeRTOS/Source/include/ -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM33_NTZ/non_secure/ -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/ -I ../Middlewares/Third_Party/CMSIS/RTOS2/Include/-I./RTE/_FINALLY_12.17_LED_CONTROL-ID:/keil/ARM/CMSIS/5.8.0/CMSIS/Core/Include-ID:/keil/Keil/STM32U5xx_DFP/2.1.0/Drivers/CMSIS/Device/ST/STM32U5xx/Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32U575xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32U575xx-o finally_12.17_led_control/adc.o -MD)
+I (..\Core\Inc\adc.h)(0x695DFB8C)
+I (..\Core\Inc\main.h)(0x695F23B9)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal.h)(0x691AC264)
+I (..\Core\Inc\stm32u5xx_hal_conf.h)(0x695DFB8D)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_rcc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_def.h)(0x691AC264)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\stm32u5xx.h)(0x691AC261)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\stm32u575xx.h)(0x691AC261)
+I (..\Drivers\CMSIS\Include\core_cm33.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\Drivers\CMSIS\Include\cmsis_version.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_compiler.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_armclang.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (D:\keil\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\Drivers\CMSIS\Include\mpu_armv8.h)(0x691AC264)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\system_stm32u5xx.h)(0x691AC261)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+I (D:\keil\ARM\ARMCLANG\include\math.h)(0x603507CA)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_rcc_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_gpio.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_gpio_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_icache.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_dma.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_dma_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_cortex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_adc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_ll_adc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_adc_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_flash.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_flash_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_i2c.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_i2c_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_pwr.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_pwr_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_tim.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_tim_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_uart.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_uart_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_exti.h)(0x691AC264)
+F (../Core/Src/i2c.c)(0x694206F8)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32U5xx/Include -I ../Drivers/CMSIS/Include -I ../Middlewares/Third_Party/FreeRTOS/Source/include/ -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM33_NTZ/non_secure/ -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/ -I ../Middlewares/Third_Party/CMSIS/RTOS2/Include/-I./RTE/_FINALLY_12.17_LED_CONTROL-ID:/keil/ARM/CMSIS/5.8.0/CMSIS/Core/Include-ID:/keil/Keil/STM32U5xx_DFP/2.1.0/Drivers/CMSIS/Device/ST/STM32U5xx/Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32U575xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32U575xx-o finally_12.17_led_control/i2c.o -MD)
+I (..\Core\Inc\i2c.h)(0x694206F8)
+I (..\Core\Inc\main.h)(0x695F23B9)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal.h)(0x691AC264)
+I (..\Core\Inc\stm32u5xx_hal_conf.h)(0x695DFB8D)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_rcc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_def.h)(0x691AC264)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\stm32u5xx.h)(0x691AC261)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\stm32u575xx.h)(0x691AC261)
+I (..\Drivers\CMSIS\Include\core_cm33.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\Drivers\CMSIS\Include\cmsis_version.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_compiler.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_armclang.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (D:\keil\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\Drivers\CMSIS\Include\mpu_armv8.h)(0x691AC264)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\system_stm32u5xx.h)(0x691AC261)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+I (D:\keil\ARM\ARMCLANG\include\math.h)(0x603507CA)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_rcc_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_gpio.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_gpio_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_icache.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_dma.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_dma_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_cortex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_adc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_ll_adc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_adc_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_flash.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_flash_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_i2c.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_i2c_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_pwr.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_pwr_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_tim.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_tim_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_uart.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_uart_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_exti.h)(0x691AC264)
+F (../Core/Src/icache.c)(0x694206F8)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32U5xx/Include -I ../Drivers/CMSIS/Include -I ../Middlewares/Third_Party/FreeRTOS/Source/include/ -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM33_NTZ/non_secure/ -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/ -I ../Middlewares/Third_Party/CMSIS/RTOS2/Include/-I./RTE/_FINALLY_12.17_LED_CONTROL-ID:/keil/ARM/CMSIS/5.8.0/CMSIS/Core/Include-ID:/keil/Keil/STM32U5xx_DFP/2.1.0/Drivers/CMSIS/Device/ST/STM32U5xx/Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32U575xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32U575xx-o finally_12.17_led_control/icache.o -MD)
+I (..\Core\Inc\icache.h)(0x694206F8)
+I (..\Core\Inc\main.h)(0x695F23B9)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal.h)(0x691AC264)
+I (..\Core\Inc\stm32u5xx_hal_conf.h)(0x695DFB8D)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_rcc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_def.h)(0x691AC264)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\stm32u5xx.h)(0x691AC261)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\stm32u575xx.h)(0x691AC261)
+I (..\Drivers\CMSIS\Include\core_cm33.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\Drivers\CMSIS\Include\cmsis_version.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_compiler.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_armclang.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (D:\keil\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\Drivers\CMSIS\Include\mpu_armv8.h)(0x691AC264)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\system_stm32u5xx.h)(0x691AC261)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+I (D:\keil\ARM\ARMCLANG\include\math.h)(0x603507CA)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_rcc_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_gpio.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_gpio_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_icache.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_dma.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_dma_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_cortex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_adc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_ll_adc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_adc_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_flash.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_flash_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_i2c.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_i2c_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_pwr.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_pwr_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_tim.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_tim_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_uart.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_uart_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_exti.h)(0x691AC264)
+F (../Core/Src/usart.c)(0x6959DFEE)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32U5xx/Include -I ../Drivers/CMSIS/Include -I ../Middlewares/Third_Party/FreeRTOS/Source/include/ -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM33_NTZ/non_secure/ -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/ -I ../Middlewares/Third_Party/CMSIS/RTOS2/Include/-I./RTE/_FINALLY_12.17_LED_CONTROL-ID:/keil/ARM/CMSIS/5.8.0/CMSIS/Core/Include-ID:/keil/Keil/STM32U5xx_DFP/2.1.0/Drivers/CMSIS/Device/ST/STM32U5xx/Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32U575xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32U575xx-o finally_12.17_led_control/usart.o -MD)
+I (..\Core\Inc\usart.h)(0x694206F8)
+I (..\Core\Inc\main.h)(0x695F23B9)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal.h)(0x691AC264)
+I (..\Core\Inc\stm32u5xx_hal_conf.h)(0x695DFB8D)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_rcc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_def.h)(0x691AC264)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\stm32u5xx.h)(0x691AC261)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\stm32u575xx.h)(0x691AC261)
+I (..\Drivers\CMSIS\Include\core_cm33.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\Drivers\CMSIS\Include\cmsis_version.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_compiler.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_armclang.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (D:\keil\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\Drivers\CMSIS\Include\mpu_armv8.h)(0x691AC264)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\system_stm32u5xx.h)(0x691AC261)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+I (D:\keil\ARM\ARMCLANG\include\math.h)(0x603507CA)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_rcc_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_gpio.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_gpio_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_icache.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_dma.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_dma_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_cortex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_adc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_ll_adc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_adc_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_flash.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_flash_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_i2c.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_i2c_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_pwr.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_pwr_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_tim.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_tim_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_uart.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_uart_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_exti.h)(0x691AC264)
+F (../Core/Src/stm32u5xx_it.c)(0x6959DFEE)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32U5xx/Include -I ../Drivers/CMSIS/Include -I ../Middlewares/Third_Party/FreeRTOS/Source/include/ -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM33_NTZ/non_secure/ -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/ -I ../Middlewares/Third_Party/CMSIS/RTOS2/Include/-I./RTE/_FINALLY_12.17_LED_CONTROL-ID:/keil/ARM/CMSIS/5.8.0/CMSIS/Core/Include-ID:/keil/Keil/STM32U5xx_DFP/2.1.0/Drivers/CMSIS/Device/ST/STM32U5xx/Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32U575xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32U575xx-o finally_12.17_led_control/stm32u5xx_it.o -MD)
+I (..\Core\Inc\main.h)(0x695F23B9)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal.h)(0x691AC264)
+I (..\Core\Inc\stm32u5xx_hal_conf.h)(0x695DFB8D)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_rcc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_def.h)(0x691AC264)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\stm32u5xx.h)(0x691AC261)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\stm32u575xx.h)(0x691AC261)
+I (..\Drivers\CMSIS\Include\core_cm33.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\Drivers\CMSIS\Include\cmsis_version.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_compiler.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_armclang.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (D:\keil\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\Drivers\CMSIS\Include\mpu_armv8.h)(0x691AC264)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\system_stm32u5xx.h)(0x691AC261)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+I (D:\keil\ARM\ARMCLANG\include\math.h)(0x603507CA)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_rcc_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_gpio.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_gpio_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_icache.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_dma.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_dma_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_cortex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_adc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_ll_adc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_adc_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_flash.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_flash_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_i2c.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_i2c_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_pwr.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_pwr_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_tim.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_tim_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_uart.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_uart_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_exti.h)(0x691AC264)
+I (..\Core\Inc\stm32u5xx_it.h)(0x6959DFEE)
+F (../Core/Src/stm32u5xx_hal_msp.c)(0x694206F8)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32U5xx/Include -I ../Drivers/CMSIS/Include -I ../Middlewares/Third_Party/FreeRTOS/Source/include/ -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM33_NTZ/non_secure/ -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/ -I ../Middlewares/Third_Party/CMSIS/RTOS2/Include/-I./RTE/_FINALLY_12.17_LED_CONTROL-ID:/keil/ARM/CMSIS/5.8.0/CMSIS/Core/Include-ID:/keil/Keil/STM32U5xx_DFP/2.1.0/Drivers/CMSIS/Device/ST/STM32U5xx/Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32U575xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32U575xx-o finally_12.17_led_control/stm32u5xx_hal_msp.o -MD)
+I (..\Core\Inc\main.h)(0x695F23B9)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal.h)(0x691AC264)
+I (..\Core\Inc\stm32u5xx_hal_conf.h)(0x695DFB8D)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_rcc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_def.h)(0x691AC264)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\stm32u5xx.h)(0x691AC261)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\stm32u575xx.h)(0x691AC261)
+I (..\Drivers\CMSIS\Include\core_cm33.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\Drivers\CMSIS\Include\cmsis_version.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_compiler.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_armclang.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (D:\keil\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\Drivers\CMSIS\Include\mpu_armv8.h)(0x691AC264)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\system_stm32u5xx.h)(0x691AC261)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+I (D:\keil\ARM\ARMCLANG\include\math.h)(0x603507CA)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_rcc_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_gpio.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_gpio_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_icache.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_dma.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_dma_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_cortex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_adc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_ll_adc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_adc_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_flash.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_flash_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_i2c.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_i2c_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_pwr.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_pwr_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_tim.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_tim_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_uart.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_uart_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_exti.h)(0x691AC264)
+F (../Core/Src/stm32u5xx_hal_timebase_tim.c)(0x694206F8)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32U5xx/Include -I ../Drivers/CMSIS/Include -I ../Middlewares/Third_Party/FreeRTOS/Source/include/ -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM33_NTZ/non_secure/ -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/ -I ../Middlewares/Third_Party/CMSIS/RTOS2/Include/-I./RTE/_FINALLY_12.17_LED_CONTROL-ID:/keil/ARM/CMSIS/5.8.0/CMSIS/Core/Include-ID:/keil/Keil/STM32U5xx_DFP/2.1.0/Drivers/CMSIS/Device/ST/STM32U5xx/Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32U575xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32U575xx-o finally_12.17_led_control/stm32u5xx_hal_timebase_tim.o -MD)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal.h)(0x691AC264)
+I (..\Core\Inc\stm32u5xx_hal_conf.h)(0x695DFB8D)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_rcc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_def.h)(0x691AC264)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\stm32u5xx.h)(0x691AC261)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\stm32u575xx.h)(0x691AC261)
+I (..\Drivers\CMSIS\Include\core_cm33.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\Drivers\CMSIS\Include\cmsis_version.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_compiler.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_armclang.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (D:\keil\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\Drivers\CMSIS\Include\mpu_armv8.h)(0x691AC264)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\system_stm32u5xx.h)(0x691AC261)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+I (D:\keil\ARM\ARMCLANG\include\math.h)(0x603507CA)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_rcc_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_gpio.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_gpio_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_icache.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_dma.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_dma_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_cortex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_adc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_ll_adc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_adc_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_flash.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_flash_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_i2c.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_i2c_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_pwr.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_pwr_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_tim.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_tim_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_uart.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_uart_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_exti.h)(0x691AC264)
+F (../Drivers/STM32U5xx_HAL_Driver/Src/stm32u5xx_hal_adc.c)(0x691AC264)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32U5xx/Include -I ../Drivers/CMSIS/Include -I ../Middlewares/Third_Party/FreeRTOS/Source/include/ -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM33_NTZ/non_secure/ -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/ -I ../Middlewares/Third_Party/CMSIS/RTOS2/Include/-I./RTE/_FINALLY_12.17_LED_CONTROL-ID:/keil/ARM/CMSIS/5.8.0/CMSIS/Core/Include-ID:/keil/Keil/STM32U5xx_DFP/2.1.0/Drivers/CMSIS/Device/ST/STM32U5xx/Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32U575xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32U575xx-o finally_12.17_led_control/stm32u5xx_hal_adc.o -MD)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal.h)(0x691AC264)
+I (..\Core\Inc\stm32u5xx_hal_conf.h)(0x695DFB8D)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_rcc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_def.h)(0x691AC264)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\stm32u5xx.h)(0x691AC261)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\stm32u575xx.h)(0x691AC261)
+I (..\Drivers\CMSIS\Include\core_cm33.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\Drivers\CMSIS\Include\cmsis_version.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_compiler.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_armclang.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (D:\keil\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\Drivers\CMSIS\Include\mpu_armv8.h)(0x691AC264)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\system_stm32u5xx.h)(0x691AC261)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+I (D:\keil\ARM\ARMCLANG\include\math.h)(0x603507CA)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_rcc_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_gpio.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_gpio_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_icache.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_dma.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_dma_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_cortex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_adc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_ll_adc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_adc_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_flash.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_flash_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_i2c.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_i2c_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_pwr.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_pwr_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_tim.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_tim_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_uart.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_uart_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_exti.h)(0x691AC264)
+F (../Drivers/STM32U5xx_HAL_Driver/Src/stm32u5xx_hal_adc_ex.c)(0x691AC264)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32U5xx/Include -I ../Drivers/CMSIS/Include -I ../Middlewares/Third_Party/FreeRTOS/Source/include/ -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM33_NTZ/non_secure/ -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/ -I ../Middlewares/Third_Party/CMSIS/RTOS2/Include/-I./RTE/_FINALLY_12.17_LED_CONTROL-ID:/keil/ARM/CMSIS/5.8.0/CMSIS/Core/Include-ID:/keil/Keil/STM32U5xx_DFP/2.1.0/Drivers/CMSIS/Device/ST/STM32U5xx/Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32U575xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32U575xx-o finally_12.17_led_control/stm32u5xx_hal_adc_ex.o -MD)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal.h)(0x691AC264)
+I (..\Core\Inc\stm32u5xx_hal_conf.h)(0x695DFB8D)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_rcc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_def.h)(0x691AC264)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\stm32u5xx.h)(0x691AC261)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\stm32u575xx.h)(0x691AC261)
+I (..\Drivers\CMSIS\Include\core_cm33.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\Drivers\CMSIS\Include\cmsis_version.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_compiler.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_armclang.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (D:\keil\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\Drivers\CMSIS\Include\mpu_armv8.h)(0x691AC264)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\system_stm32u5xx.h)(0x691AC261)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+I (D:\keil\ARM\ARMCLANG\include\math.h)(0x603507CA)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_rcc_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_gpio.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_gpio_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_icache.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_dma.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_dma_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_cortex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_adc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_ll_adc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_adc_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_flash.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_flash_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_i2c.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_i2c_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_pwr.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_pwr_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_tim.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_tim_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_uart.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_uart_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_exti.h)(0x691AC264)
+F (../Drivers/STM32U5xx_HAL_Driver/Src/stm32u5xx_hal_dma.c)(0x691AC264)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32U5xx/Include -I ../Drivers/CMSIS/Include -I ../Middlewares/Third_Party/FreeRTOS/Source/include/ -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM33_NTZ/non_secure/ -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/ -I ../Middlewares/Third_Party/CMSIS/RTOS2/Include/-I./RTE/_FINALLY_12.17_LED_CONTROL-ID:/keil/ARM/CMSIS/5.8.0/CMSIS/Core/Include-ID:/keil/Keil/STM32U5xx_DFP/2.1.0/Drivers/CMSIS/Device/ST/STM32U5xx/Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32U575xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32U575xx-o finally_12.17_led_control/stm32u5xx_hal_dma.o -MD)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal.h)(0x691AC264)
+I (..\Core\Inc\stm32u5xx_hal_conf.h)(0x695DFB8D)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_rcc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_def.h)(0x691AC264)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\stm32u5xx.h)(0x691AC261)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\stm32u575xx.h)(0x691AC261)
+I (..\Drivers\CMSIS\Include\core_cm33.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\Drivers\CMSIS\Include\cmsis_version.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_compiler.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_armclang.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (D:\keil\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\Drivers\CMSIS\Include\mpu_armv8.h)(0x691AC264)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\system_stm32u5xx.h)(0x691AC261)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+I (D:\keil\ARM\ARMCLANG\include\math.h)(0x603507CA)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_rcc_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_gpio.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_gpio_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_icache.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_dma.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_dma_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_cortex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_adc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_ll_adc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_adc_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_flash.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_flash_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_i2c.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_i2c_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_pwr.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_pwr_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_tim.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_tim_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_uart.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_uart_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_exti.h)(0x691AC264)
+F (../Drivers/STM32U5xx_HAL_Driver/Src/stm32u5xx_hal_dma_ex.c)(0x691AC264)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32U5xx/Include -I ../Drivers/CMSIS/Include -I ../Middlewares/Third_Party/FreeRTOS/Source/include/ -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM33_NTZ/non_secure/ -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/ -I ../Middlewares/Third_Party/CMSIS/RTOS2/Include/-I./RTE/_FINALLY_12.17_LED_CONTROL-ID:/keil/ARM/CMSIS/5.8.0/CMSIS/Core/Include-ID:/keil/Keil/STM32U5xx_DFP/2.1.0/Drivers/CMSIS/Device/ST/STM32U5xx/Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32U575xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32U575xx-o finally_12.17_led_control/stm32u5xx_hal_dma_ex.o -MD)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal.h)(0x691AC264)
+I (..\Core\Inc\stm32u5xx_hal_conf.h)(0x695DFB8D)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_rcc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_def.h)(0x691AC264)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\stm32u5xx.h)(0x691AC261)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\stm32u575xx.h)(0x691AC261)
+I (..\Drivers\CMSIS\Include\core_cm33.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\Drivers\CMSIS\Include\cmsis_version.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_compiler.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_armclang.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (D:\keil\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\Drivers\CMSIS\Include\mpu_armv8.h)(0x691AC264)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\system_stm32u5xx.h)(0x691AC261)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+I (D:\keil\ARM\ARMCLANG\include\math.h)(0x603507CA)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_rcc_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_gpio.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_gpio_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_icache.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_dma.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_dma_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_cortex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_adc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_ll_adc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_adc_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_flash.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_flash_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_i2c.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_i2c_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_pwr.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_pwr_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_tim.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_tim_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_uart.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_uart_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_exti.h)(0x691AC264)
+F (../Drivers/STM32U5xx_HAL_Driver/Src/stm32u5xx_hal.c)(0x691AC264)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32U5xx/Include -I ../Drivers/CMSIS/Include -I ../Middlewares/Third_Party/FreeRTOS/Source/include/ -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM33_NTZ/non_secure/ -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/ -I ../Middlewares/Third_Party/CMSIS/RTOS2/Include/-I./RTE/_FINALLY_12.17_LED_CONTROL-ID:/keil/ARM/CMSIS/5.8.0/CMSIS/Core/Include-ID:/keil/Keil/STM32U5xx_DFP/2.1.0/Drivers/CMSIS/Device/ST/STM32U5xx/Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32U575xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32U575xx-o finally_12.17_led_control/stm32u5xx_hal.o -MD)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal.h)(0x691AC264)
+I (..\Core\Inc\stm32u5xx_hal_conf.h)(0x695DFB8D)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_rcc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_def.h)(0x691AC264)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\stm32u5xx.h)(0x691AC261)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\stm32u575xx.h)(0x691AC261)
+I (..\Drivers\CMSIS\Include\core_cm33.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\Drivers\CMSIS\Include\cmsis_version.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_compiler.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_armclang.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (D:\keil\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\Drivers\CMSIS\Include\mpu_armv8.h)(0x691AC264)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\system_stm32u5xx.h)(0x691AC261)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+I (D:\keil\ARM\ARMCLANG\include\math.h)(0x603507CA)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_rcc_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_gpio.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_gpio_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_icache.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_dma.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_dma_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_cortex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_adc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_ll_adc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_adc_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_flash.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_flash_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_i2c.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_i2c_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_pwr.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_pwr_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_tim.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_tim_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_uart.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_uart_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_exti.h)(0x691AC264)
+F (../Drivers/STM32U5xx_HAL_Driver/Src/stm32u5xx_hal_i2c.c)(0x691AC264)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32U5xx/Include -I ../Drivers/CMSIS/Include -I ../Middlewares/Third_Party/FreeRTOS/Source/include/ -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM33_NTZ/non_secure/ -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/ -I ../Middlewares/Third_Party/CMSIS/RTOS2/Include/-I./RTE/_FINALLY_12.17_LED_CONTROL-ID:/keil/ARM/CMSIS/5.8.0/CMSIS/Core/Include-ID:/keil/Keil/STM32U5xx_DFP/2.1.0/Drivers/CMSIS/Device/ST/STM32U5xx/Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32U575xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32U575xx-o finally_12.17_led_control/stm32u5xx_hal_i2c.o -MD)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal.h)(0x691AC264)
+I (..\Core\Inc\stm32u5xx_hal_conf.h)(0x695DFB8D)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_rcc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_def.h)(0x691AC264)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\stm32u5xx.h)(0x691AC261)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\stm32u575xx.h)(0x691AC261)
+I (..\Drivers\CMSIS\Include\core_cm33.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\Drivers\CMSIS\Include\cmsis_version.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_compiler.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_armclang.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (D:\keil\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\Drivers\CMSIS\Include\mpu_armv8.h)(0x691AC264)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\system_stm32u5xx.h)(0x691AC261)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+I (D:\keil\ARM\ARMCLANG\include\math.h)(0x603507CA)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_rcc_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_gpio.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_gpio_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_icache.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_dma.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_dma_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_cortex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_adc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_ll_adc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_adc_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_flash.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_flash_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_i2c.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_i2c_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_pwr.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_pwr_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_tim.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_tim_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_uart.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_uart_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_exti.h)(0x691AC264)
+F (../Drivers/STM32U5xx_HAL_Driver/Src/stm32u5xx_hal_i2c_ex.c)(0x691AC264)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32U5xx/Include -I ../Drivers/CMSIS/Include -I ../Middlewares/Third_Party/FreeRTOS/Source/include/ -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM33_NTZ/non_secure/ -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/ -I ../Middlewares/Third_Party/CMSIS/RTOS2/Include/-I./RTE/_FINALLY_12.17_LED_CONTROL-ID:/keil/ARM/CMSIS/5.8.0/CMSIS/Core/Include-ID:/keil/Keil/STM32U5xx_DFP/2.1.0/Drivers/CMSIS/Device/ST/STM32U5xx/Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32U575xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32U575xx-o finally_12.17_led_control/stm32u5xx_hal_i2c_ex.o -MD)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal.h)(0x691AC264)
+I (..\Core\Inc\stm32u5xx_hal_conf.h)(0x695DFB8D)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_rcc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_def.h)(0x691AC264)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\stm32u5xx.h)(0x691AC261)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\stm32u575xx.h)(0x691AC261)
+I (..\Drivers\CMSIS\Include\core_cm33.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\Drivers\CMSIS\Include\cmsis_version.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_compiler.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_armclang.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (D:\keil\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\Drivers\CMSIS\Include\mpu_armv8.h)(0x691AC264)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\system_stm32u5xx.h)(0x691AC261)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+I (D:\keil\ARM\ARMCLANG\include\math.h)(0x603507CA)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_rcc_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_gpio.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_gpio_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_icache.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_dma.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_dma_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_cortex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_adc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_ll_adc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_adc_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_flash.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_flash_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_i2c.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_i2c_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_pwr.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_pwr_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_tim.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_tim_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_uart.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_uart_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_exti.h)(0x691AC264)
+F (../Drivers/STM32U5xx_HAL_Driver/Src/stm32u5xx_hal_rcc.c)(0x691AC264)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32U5xx/Include -I ../Drivers/CMSIS/Include -I ../Middlewares/Third_Party/FreeRTOS/Source/include/ -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM33_NTZ/non_secure/ -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/ -I ../Middlewares/Third_Party/CMSIS/RTOS2/Include/-I./RTE/_FINALLY_12.17_LED_CONTROL-ID:/keil/ARM/CMSIS/5.8.0/CMSIS/Core/Include-ID:/keil/Keil/STM32U5xx_DFP/2.1.0/Drivers/CMSIS/Device/ST/STM32U5xx/Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32U575xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32U575xx-o finally_12.17_led_control/stm32u5xx_hal_rcc.o -MD)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal.h)(0x691AC264)
+I (..\Core\Inc\stm32u5xx_hal_conf.h)(0x695DFB8D)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_rcc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_def.h)(0x691AC264)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\stm32u5xx.h)(0x691AC261)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\stm32u575xx.h)(0x691AC261)
+I (..\Drivers\CMSIS\Include\core_cm33.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\Drivers\CMSIS\Include\cmsis_version.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_compiler.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_armclang.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (D:\keil\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\Drivers\CMSIS\Include\mpu_armv8.h)(0x691AC264)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\system_stm32u5xx.h)(0x691AC261)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+I (D:\keil\ARM\ARMCLANG\include\math.h)(0x603507CA)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_rcc_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_gpio.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_gpio_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_icache.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_dma.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_dma_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_cortex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_adc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_ll_adc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_adc_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_flash.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_flash_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_i2c.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_i2c_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_pwr.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_pwr_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_tim.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_tim_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_uart.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_uart_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_exti.h)(0x691AC264)
+F (../Drivers/STM32U5xx_HAL_Driver/Src/stm32u5xx_hal_rcc_ex.c)(0x691AC264)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32U5xx/Include -I ../Drivers/CMSIS/Include -I ../Middlewares/Third_Party/FreeRTOS/Source/include/ -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM33_NTZ/non_secure/ -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/ -I ../Middlewares/Third_Party/CMSIS/RTOS2/Include/-I./RTE/_FINALLY_12.17_LED_CONTROL-ID:/keil/ARM/CMSIS/5.8.0/CMSIS/Core/Include-ID:/keil/Keil/STM32U5xx_DFP/2.1.0/Drivers/CMSIS/Device/ST/STM32U5xx/Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32U575xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32U575xx-o finally_12.17_led_control/stm32u5xx_hal_rcc_ex.o -MD)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal.h)(0x691AC264)
+I (..\Core\Inc\stm32u5xx_hal_conf.h)(0x695DFB8D)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_rcc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_def.h)(0x691AC264)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\stm32u5xx.h)(0x691AC261)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\stm32u575xx.h)(0x691AC261)
+I (..\Drivers\CMSIS\Include\core_cm33.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\Drivers\CMSIS\Include\cmsis_version.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_compiler.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_armclang.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (D:\keil\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\Drivers\CMSIS\Include\mpu_armv8.h)(0x691AC264)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\system_stm32u5xx.h)(0x691AC261)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+I (D:\keil\ARM\ARMCLANG\include\math.h)(0x603507CA)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_rcc_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_gpio.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_gpio_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_icache.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_dma.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_dma_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_cortex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_adc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_ll_adc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_adc_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_flash.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_flash_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_i2c.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_i2c_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_pwr.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_pwr_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_tim.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_tim_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_uart.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_uart_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_exti.h)(0x691AC264)
+F (../Drivers/STM32U5xx_HAL_Driver/Src/stm32u5xx_hal_cortex.c)(0x691AC264)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32U5xx/Include -I ../Drivers/CMSIS/Include -I ../Middlewares/Third_Party/FreeRTOS/Source/include/ -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM33_NTZ/non_secure/ -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/ -I ../Middlewares/Third_Party/CMSIS/RTOS2/Include/-I./RTE/_FINALLY_12.17_LED_CONTROL-ID:/keil/ARM/CMSIS/5.8.0/CMSIS/Core/Include-ID:/keil/Keil/STM32U5xx_DFP/2.1.0/Drivers/CMSIS/Device/ST/STM32U5xx/Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32U575xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32U575xx-o finally_12.17_led_control/stm32u5xx_hal_cortex.o -MD)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal.h)(0x691AC264)
+I (..\Core\Inc\stm32u5xx_hal_conf.h)(0x695DFB8D)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_rcc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_def.h)(0x691AC264)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\stm32u5xx.h)(0x691AC261)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\stm32u575xx.h)(0x691AC261)
+I (..\Drivers\CMSIS\Include\core_cm33.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\Drivers\CMSIS\Include\cmsis_version.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_compiler.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_armclang.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (D:\keil\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\Drivers\CMSIS\Include\mpu_armv8.h)(0x691AC264)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\system_stm32u5xx.h)(0x691AC261)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+I (D:\keil\ARM\ARMCLANG\include\math.h)(0x603507CA)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_rcc_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_gpio.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_gpio_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_icache.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_dma.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_dma_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_cortex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_adc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_ll_adc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_adc_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_flash.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_flash_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_i2c.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_i2c_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_pwr.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_pwr_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_tim.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_tim_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_uart.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_uart_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_exti.h)(0x691AC264)
+F (../Drivers/STM32U5xx_HAL_Driver/Src/stm32u5xx_hal_flash.c)(0x691AC264)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32U5xx/Include -I ../Drivers/CMSIS/Include -I ../Middlewares/Third_Party/FreeRTOS/Source/include/ -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM33_NTZ/non_secure/ -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/ -I ../Middlewares/Third_Party/CMSIS/RTOS2/Include/-I./RTE/_FINALLY_12.17_LED_CONTROL-ID:/keil/ARM/CMSIS/5.8.0/CMSIS/Core/Include-ID:/keil/Keil/STM32U5xx_DFP/2.1.0/Drivers/CMSIS/Device/ST/STM32U5xx/Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32U575xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32U575xx-o finally_12.17_led_control/stm32u5xx_hal_flash.o -MD)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal.h)(0x691AC264)
+I (..\Core\Inc\stm32u5xx_hal_conf.h)(0x695DFB8D)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_rcc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_def.h)(0x691AC264)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\stm32u5xx.h)(0x691AC261)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\stm32u575xx.h)(0x691AC261)
+I (..\Drivers\CMSIS\Include\core_cm33.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\Drivers\CMSIS\Include\cmsis_version.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_compiler.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_armclang.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (D:\keil\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\Drivers\CMSIS\Include\mpu_armv8.h)(0x691AC264)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\system_stm32u5xx.h)(0x691AC261)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+I (D:\keil\ARM\ARMCLANG\include\math.h)(0x603507CA)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_rcc_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_gpio.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_gpio_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_icache.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_dma.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_dma_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_cortex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_adc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_ll_adc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_adc_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_flash.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_flash_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_i2c.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_i2c_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_pwr.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_pwr_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_tim.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_tim_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_uart.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_uart_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_exti.h)(0x691AC264)
+F (../Drivers/STM32U5xx_HAL_Driver/Src/stm32u5xx_hal_flash_ex.c)(0x691AC264)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32U5xx/Include -I ../Drivers/CMSIS/Include -I ../Middlewares/Third_Party/FreeRTOS/Source/include/ -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM33_NTZ/non_secure/ -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/ -I ../Middlewares/Third_Party/CMSIS/RTOS2/Include/-I./RTE/_FINALLY_12.17_LED_CONTROL-ID:/keil/ARM/CMSIS/5.8.0/CMSIS/Core/Include-ID:/keil/Keil/STM32U5xx_DFP/2.1.0/Drivers/CMSIS/Device/ST/STM32U5xx/Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32U575xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32U575xx-o finally_12.17_led_control/stm32u5xx_hal_flash_ex.o -MD)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal.h)(0x691AC264)
+I (..\Core\Inc\stm32u5xx_hal_conf.h)(0x695DFB8D)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_rcc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_def.h)(0x691AC264)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\stm32u5xx.h)(0x691AC261)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\stm32u575xx.h)(0x691AC261)
+I (..\Drivers\CMSIS\Include\core_cm33.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\Drivers\CMSIS\Include\cmsis_version.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_compiler.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_armclang.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (D:\keil\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\Drivers\CMSIS\Include\mpu_armv8.h)(0x691AC264)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\system_stm32u5xx.h)(0x691AC261)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+I (D:\keil\ARM\ARMCLANG\include\math.h)(0x603507CA)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_rcc_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_gpio.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_gpio_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_icache.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_dma.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_dma_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_cortex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_adc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_ll_adc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_adc_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_flash.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_flash_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_i2c.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_i2c_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_pwr.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_pwr_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_tim.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_tim_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_uart.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_uart_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_exti.h)(0x691AC264)
+F (../Drivers/STM32U5xx_HAL_Driver/Src/stm32u5xx_hal_gpio.c)(0x691AC264)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32U5xx/Include -I ../Drivers/CMSIS/Include -I ../Middlewares/Third_Party/FreeRTOS/Source/include/ -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM33_NTZ/non_secure/ -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/ -I ../Middlewares/Third_Party/CMSIS/RTOS2/Include/-I./RTE/_FINALLY_12.17_LED_CONTROL-ID:/keil/ARM/CMSIS/5.8.0/CMSIS/Core/Include-ID:/keil/Keil/STM32U5xx_DFP/2.1.0/Drivers/CMSIS/Device/ST/STM32U5xx/Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32U575xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32U575xx-o finally_12.17_led_control/stm32u5xx_hal_gpio.o -MD)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal.h)(0x691AC264)
+I (..\Core\Inc\stm32u5xx_hal_conf.h)(0x695DFB8D)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_rcc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_def.h)(0x691AC264)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\stm32u5xx.h)(0x691AC261)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\stm32u575xx.h)(0x691AC261)
+I (..\Drivers\CMSIS\Include\core_cm33.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\Drivers\CMSIS\Include\cmsis_version.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_compiler.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_armclang.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (D:\keil\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\Drivers\CMSIS\Include\mpu_armv8.h)(0x691AC264)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\system_stm32u5xx.h)(0x691AC261)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+I (D:\keil\ARM\ARMCLANG\include\math.h)(0x603507CA)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_rcc_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_gpio.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_gpio_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_icache.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_dma.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_dma_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_cortex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_adc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_ll_adc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_adc_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_flash.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_flash_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_i2c.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_i2c_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_pwr.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_pwr_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_tim.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_tim_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_uart.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_uart_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_exti.h)(0x691AC264)
+F (../Drivers/STM32U5xx_HAL_Driver/Src/stm32u5xx_hal_exti.c)(0x691AC264)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32U5xx/Include -I ../Drivers/CMSIS/Include -I ../Middlewares/Third_Party/FreeRTOS/Source/include/ -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM33_NTZ/non_secure/ -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/ -I ../Middlewares/Third_Party/CMSIS/RTOS2/Include/-I./RTE/_FINALLY_12.17_LED_CONTROL-ID:/keil/ARM/CMSIS/5.8.0/CMSIS/Core/Include-ID:/keil/Keil/STM32U5xx_DFP/2.1.0/Drivers/CMSIS/Device/ST/STM32U5xx/Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32U575xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32U575xx-o finally_12.17_led_control/stm32u5xx_hal_exti.o -MD)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal.h)(0x691AC264)
+I (..\Core\Inc\stm32u5xx_hal_conf.h)(0x695DFB8D)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_rcc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_def.h)(0x691AC264)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\stm32u5xx.h)(0x691AC261)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\stm32u575xx.h)(0x691AC261)
+I (..\Drivers\CMSIS\Include\core_cm33.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\Drivers\CMSIS\Include\cmsis_version.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_compiler.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_armclang.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (D:\keil\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\Drivers\CMSIS\Include\mpu_armv8.h)(0x691AC264)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\system_stm32u5xx.h)(0x691AC261)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+I (D:\keil\ARM\ARMCLANG\include\math.h)(0x603507CA)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_rcc_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_gpio.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_gpio_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_icache.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_dma.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_dma_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_cortex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_adc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_ll_adc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_adc_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_flash.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_flash_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_i2c.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_i2c_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_pwr.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_pwr_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_tim.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_tim_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_uart.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_uart_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_exti.h)(0x691AC264)
+F (../Drivers/STM32U5xx_HAL_Driver/Src/stm32u5xx_hal_pwr.c)(0x691AC264)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32U5xx/Include -I ../Drivers/CMSIS/Include -I ../Middlewares/Third_Party/FreeRTOS/Source/include/ -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM33_NTZ/non_secure/ -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/ -I ../Middlewares/Third_Party/CMSIS/RTOS2/Include/-I./RTE/_FINALLY_12.17_LED_CONTROL-ID:/keil/ARM/CMSIS/5.8.0/CMSIS/Core/Include-ID:/keil/Keil/STM32U5xx_DFP/2.1.0/Drivers/CMSIS/Device/ST/STM32U5xx/Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32U575xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32U575xx-o finally_12.17_led_control/stm32u5xx_hal_pwr.o -MD)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal.h)(0x691AC264)
+I (..\Core\Inc\stm32u5xx_hal_conf.h)(0x695DFB8D)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_rcc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_def.h)(0x691AC264)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\stm32u5xx.h)(0x691AC261)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\stm32u575xx.h)(0x691AC261)
+I (..\Drivers\CMSIS\Include\core_cm33.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\Drivers\CMSIS\Include\cmsis_version.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_compiler.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_armclang.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (D:\keil\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\Drivers\CMSIS\Include\mpu_armv8.h)(0x691AC264)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\system_stm32u5xx.h)(0x691AC261)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+I (D:\keil\ARM\ARMCLANG\include\math.h)(0x603507CA)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_rcc_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_gpio.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_gpio_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_icache.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_dma.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_dma_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_cortex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_adc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_ll_adc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_adc_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_flash.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_flash_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_i2c.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_i2c_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_pwr.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_pwr_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_tim.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_tim_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_uart.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_uart_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_exti.h)(0x691AC264)
+F (../Drivers/STM32U5xx_HAL_Driver/Src/stm32u5xx_hal_pwr_ex.c)(0x691AC264)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32U5xx/Include -I ../Drivers/CMSIS/Include -I ../Middlewares/Third_Party/FreeRTOS/Source/include/ -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM33_NTZ/non_secure/ -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/ -I ../Middlewares/Third_Party/CMSIS/RTOS2/Include/-I./RTE/_FINALLY_12.17_LED_CONTROL-ID:/keil/ARM/CMSIS/5.8.0/CMSIS/Core/Include-ID:/keil/Keil/STM32U5xx_DFP/2.1.0/Drivers/CMSIS/Device/ST/STM32U5xx/Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32U575xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32U575xx-o finally_12.17_led_control/stm32u5xx_hal_pwr_ex.o -MD)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal.h)(0x691AC264)
+I (..\Core\Inc\stm32u5xx_hal_conf.h)(0x695DFB8D)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_rcc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_def.h)(0x691AC264)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\stm32u5xx.h)(0x691AC261)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\stm32u575xx.h)(0x691AC261)
+I (..\Drivers\CMSIS\Include\core_cm33.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\Drivers\CMSIS\Include\cmsis_version.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_compiler.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_armclang.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (D:\keil\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\Drivers\CMSIS\Include\mpu_armv8.h)(0x691AC264)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\system_stm32u5xx.h)(0x691AC261)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+I (D:\keil\ARM\ARMCLANG\include\math.h)(0x603507CA)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_rcc_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_gpio.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_gpio_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_icache.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_dma.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_dma_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_cortex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_adc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_ll_adc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_adc_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_flash.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_flash_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_i2c.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_i2c_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_pwr.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_pwr_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_tim.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_tim_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_uart.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_uart_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_exti.h)(0x691AC264)
+F (../Drivers/STM32U5xx_HAL_Driver/Src/stm32u5xx_hal_gtzc.c)(0x691AC264)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32U5xx/Include -I ../Drivers/CMSIS/Include -I ../Middlewares/Third_Party/FreeRTOS/Source/include/ -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM33_NTZ/non_secure/ -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/ -I ../Middlewares/Third_Party/CMSIS/RTOS2/Include/-I./RTE/_FINALLY_12.17_LED_CONTROL-ID:/keil/ARM/CMSIS/5.8.0/CMSIS/Core/Include-ID:/keil/Keil/STM32U5xx_DFP/2.1.0/Drivers/CMSIS/Device/ST/STM32U5xx/Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32U575xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32U575xx-o finally_12.17_led_control/stm32u5xx_hal_gtzc.o -MD)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal.h)(0x691AC264)
+I (..\Core\Inc\stm32u5xx_hal_conf.h)(0x695DFB8D)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_rcc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_def.h)(0x691AC264)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\stm32u5xx.h)(0x691AC261)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\stm32u575xx.h)(0x691AC261)
+I (..\Drivers\CMSIS\Include\core_cm33.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\Drivers\CMSIS\Include\cmsis_version.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_compiler.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_armclang.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (D:\keil\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\Drivers\CMSIS\Include\mpu_armv8.h)(0x691AC264)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\system_stm32u5xx.h)(0x691AC261)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+I (D:\keil\ARM\ARMCLANG\include\math.h)(0x603507CA)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_rcc_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_gpio.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_gpio_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_icache.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_dma.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_dma_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_cortex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_adc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_ll_adc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_adc_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_flash.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_flash_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_i2c.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_i2c_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_pwr.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_pwr_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_tim.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_tim_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_uart.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_uart_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_exti.h)(0x691AC264)
+F (../Drivers/STM32U5xx_HAL_Driver/Src/stm32u5xx_hal_icache.c)(0x691AC264)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32U5xx/Include -I ../Drivers/CMSIS/Include -I ../Middlewares/Third_Party/FreeRTOS/Source/include/ -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM33_NTZ/non_secure/ -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/ -I ../Middlewares/Third_Party/CMSIS/RTOS2/Include/-I./RTE/_FINALLY_12.17_LED_CONTROL-ID:/keil/ARM/CMSIS/5.8.0/CMSIS/Core/Include-ID:/keil/Keil/STM32U5xx_DFP/2.1.0/Drivers/CMSIS/Device/ST/STM32U5xx/Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32U575xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32U575xx-o finally_12.17_led_control/stm32u5xx_hal_icache.o -MD)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal.h)(0x691AC264)
+I (..\Core\Inc\stm32u5xx_hal_conf.h)(0x695DFB8D)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_rcc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_def.h)(0x691AC264)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\stm32u5xx.h)(0x691AC261)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\stm32u575xx.h)(0x691AC261)
+I (..\Drivers\CMSIS\Include\core_cm33.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\Drivers\CMSIS\Include\cmsis_version.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_compiler.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_armclang.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (D:\keil\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\Drivers\CMSIS\Include\mpu_armv8.h)(0x691AC264)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\system_stm32u5xx.h)(0x691AC261)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+I (D:\keil\ARM\ARMCLANG\include\math.h)(0x603507CA)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_rcc_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_gpio.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_gpio_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_icache.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_dma.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_dma_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_cortex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_adc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_ll_adc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_adc_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_flash.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_flash_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_i2c.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_i2c_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_pwr.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_pwr_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_tim.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_tim_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_uart.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_uart_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_exti.h)(0x691AC264)
+F (../Drivers/STM32U5xx_HAL_Driver/Src/stm32u5xx_hal_tim.c)(0x691AC264)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32U5xx/Include -I ../Drivers/CMSIS/Include -I ../Middlewares/Third_Party/FreeRTOS/Source/include/ -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM33_NTZ/non_secure/ -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/ -I ../Middlewares/Third_Party/CMSIS/RTOS2/Include/-I./RTE/_FINALLY_12.17_LED_CONTROL-ID:/keil/ARM/CMSIS/5.8.0/CMSIS/Core/Include-ID:/keil/Keil/STM32U5xx_DFP/2.1.0/Drivers/CMSIS/Device/ST/STM32U5xx/Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32U575xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32U575xx-o finally_12.17_led_control/stm32u5xx_hal_tim.o -MD)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal.h)(0x691AC264)
+I (..\Core\Inc\stm32u5xx_hal_conf.h)(0x695DFB8D)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_rcc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_def.h)(0x691AC264)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\stm32u5xx.h)(0x691AC261)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\stm32u575xx.h)(0x691AC261)
+I (..\Drivers\CMSIS\Include\core_cm33.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\Drivers\CMSIS\Include\cmsis_version.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_compiler.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_armclang.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (D:\keil\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\Drivers\CMSIS\Include\mpu_armv8.h)(0x691AC264)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\system_stm32u5xx.h)(0x691AC261)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+I (D:\keil\ARM\ARMCLANG\include\math.h)(0x603507CA)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_rcc_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_gpio.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_gpio_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_icache.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_dma.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_dma_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_cortex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_adc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_ll_adc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_adc_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_flash.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_flash_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_i2c.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_i2c_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_pwr.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_pwr_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_tim.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_tim_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_uart.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_uart_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_exti.h)(0x691AC264)
+F (../Drivers/STM32U5xx_HAL_Driver/Src/stm32u5xx_hal_tim_ex.c)(0x691AC264)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32U5xx/Include -I ../Drivers/CMSIS/Include -I ../Middlewares/Third_Party/FreeRTOS/Source/include/ -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM33_NTZ/non_secure/ -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/ -I ../Middlewares/Third_Party/CMSIS/RTOS2/Include/-I./RTE/_FINALLY_12.17_LED_CONTROL-ID:/keil/ARM/CMSIS/5.8.0/CMSIS/Core/Include-ID:/keil/Keil/STM32U5xx_DFP/2.1.0/Drivers/CMSIS/Device/ST/STM32U5xx/Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32U575xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32U575xx-o finally_12.17_led_control/stm32u5xx_hal_tim_ex.o -MD)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal.h)(0x691AC264)
+I (..\Core\Inc\stm32u5xx_hal_conf.h)(0x695DFB8D)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_rcc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_def.h)(0x691AC264)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\stm32u5xx.h)(0x691AC261)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\stm32u575xx.h)(0x691AC261)
+I (..\Drivers\CMSIS\Include\core_cm33.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\Drivers\CMSIS\Include\cmsis_version.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_compiler.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_armclang.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (D:\keil\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\Drivers\CMSIS\Include\mpu_armv8.h)(0x691AC264)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\system_stm32u5xx.h)(0x691AC261)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+I (D:\keil\ARM\ARMCLANG\include\math.h)(0x603507CA)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_rcc_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_gpio.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_gpio_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_icache.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_dma.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_dma_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_cortex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_adc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_ll_adc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_adc_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_flash.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_flash_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_i2c.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_i2c_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_pwr.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_pwr_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_tim.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_tim_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_uart.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_uart_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_exti.h)(0x691AC264)
+F (../Drivers/STM32U5xx_HAL_Driver/Src/stm32u5xx_hal_uart.c)(0x691AC264)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32U5xx/Include -I ../Drivers/CMSIS/Include -I ../Middlewares/Third_Party/FreeRTOS/Source/include/ -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM33_NTZ/non_secure/ -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/ -I ../Middlewares/Third_Party/CMSIS/RTOS2/Include/-I./RTE/_FINALLY_12.17_LED_CONTROL-ID:/keil/ARM/CMSIS/5.8.0/CMSIS/Core/Include-ID:/keil/Keil/STM32U5xx_DFP/2.1.0/Drivers/CMSIS/Device/ST/STM32U5xx/Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32U575xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32U575xx-o finally_12.17_led_control/stm32u5xx_hal_uart.o -MD)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal.h)(0x691AC264)
+I (..\Core\Inc\stm32u5xx_hal_conf.h)(0x695DFB8D)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_rcc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_def.h)(0x691AC264)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\stm32u5xx.h)(0x691AC261)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\stm32u575xx.h)(0x691AC261)
+I (..\Drivers\CMSIS\Include\core_cm33.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\Drivers\CMSIS\Include\cmsis_version.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_compiler.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_armclang.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (D:\keil\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\Drivers\CMSIS\Include\mpu_armv8.h)(0x691AC264)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\system_stm32u5xx.h)(0x691AC261)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+I (D:\keil\ARM\ARMCLANG\include\math.h)(0x603507CA)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_rcc_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_gpio.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_gpio_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_icache.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_dma.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_dma_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_cortex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_adc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_ll_adc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_adc_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_flash.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_flash_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_i2c.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_i2c_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_pwr.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_pwr_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_tim.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_tim_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_uart.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_uart_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_exti.h)(0x691AC264)
+F (../Drivers/STM32U5xx_HAL_Driver/Src/stm32u5xx_hal_uart_ex.c)(0x691AC264)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32U5xx/Include -I ../Drivers/CMSIS/Include -I ../Middlewares/Third_Party/FreeRTOS/Source/include/ -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM33_NTZ/non_secure/ -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/ -I ../Middlewares/Third_Party/CMSIS/RTOS2/Include/-I./RTE/_FINALLY_12.17_LED_CONTROL-ID:/keil/ARM/CMSIS/5.8.0/CMSIS/Core/Include-ID:/keil/Keil/STM32U5xx_DFP/2.1.0/Drivers/CMSIS/Device/ST/STM32U5xx/Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32U575xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32U575xx-o finally_12.17_led_control/stm32u5xx_hal_uart_ex.o -MD)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal.h)(0x691AC264)
+I (..\Core\Inc\stm32u5xx_hal_conf.h)(0x695DFB8D)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_rcc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_def.h)(0x691AC264)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\stm32u5xx.h)(0x691AC261)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\stm32u575xx.h)(0x691AC261)
+I (..\Drivers\CMSIS\Include\core_cm33.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\Drivers\CMSIS\Include\cmsis_version.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_compiler.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_armclang.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (D:\keil\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\Drivers\CMSIS\Include\mpu_armv8.h)(0x691AC264)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\system_stm32u5xx.h)(0x691AC261)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+I (D:\keil\ARM\ARMCLANG\include\math.h)(0x603507CA)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_rcc_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_gpio.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_gpio_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_icache.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_dma.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_dma_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_cortex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_adc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_ll_adc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_adc_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_flash.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_flash_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_i2c.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_i2c_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_pwr.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_pwr_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_tim.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_tim_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_uart.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_uart_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_exti.h)(0x691AC264)
+F (../Core/Src/system_stm32u5xx.c)(0x691AC261)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32U5xx/Include -I ../Drivers/CMSIS/Include -I ../Middlewares/Third_Party/FreeRTOS/Source/include/ -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM33_NTZ/non_secure/ -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/ -I ../Middlewares/Third_Party/CMSIS/RTOS2/Include/-I./RTE/_FINALLY_12.17_LED_CONTROL-ID:/keil/ARM/CMSIS/5.8.0/CMSIS/Core/Include-ID:/keil/Keil/STM32U5xx_DFP/2.1.0/Drivers/CMSIS/Device/ST/STM32U5xx/Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32U575xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32U575xx-o finally_12.17_led_control/system_stm32u5xx.o -MD)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\stm32u5xx.h)(0x691AC261)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\stm32u575xx.h)(0x691AC261)
+I (..\Drivers\CMSIS\Include\core_cm33.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\Drivers\CMSIS\Include\cmsis_version.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_compiler.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_armclang.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (D:\keil\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\Drivers\CMSIS\Include\mpu_armv8.h)(0x691AC264)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\system_stm32u5xx.h)(0x691AC261)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal.h)(0x691AC264)
+I (..\Core\Inc\stm32u5xx_hal_conf.h)(0x695DFB8D)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_rcc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_def.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+I (D:\keil\ARM\ARMCLANG\include\math.h)(0x603507CA)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_rcc_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_gpio.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_gpio_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_icache.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_dma.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_dma_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_cortex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_adc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_ll_adc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_adc_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_flash.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_flash_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_i2c.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_i2c_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_pwr.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_pwr_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_tim.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_tim_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_uart.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_uart_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_exti.h)(0x691AC264)
+F (../Middlewares/Third_Party/FreeRTOS/Source/croutine.c)(0x69323445)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-covered-switch-default -Wno-unreachable-code-break -I ../Core/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32U5xx/Include -I ../Drivers/CMSIS/Include -I ../Middlewares/Third_Party/FreeRTOS/Source/include/ -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM33_NTZ/non_secure/ -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/ -I ../Middlewares/Third_Party/CMSIS/RTOS2/Include/-I./RTE/_FINALLY_12.17_LED_CONTROL-ID:/keil/ARM/CMSIS/5.8.0/CMSIS/Core/Include-ID:/keil/Keil/STM32U5xx_DFP/2.1.0/Drivers/CMSIS/Device/ST/STM32U5xx/Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32U575xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32U575xx-o finally_12.17_led_control/croutine.o -MD)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\FreeRTOS.h)(0x69323445)
+I (D:\keil\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+I (D:\keil\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\Core\Inc\FreeRTOSConfig.h)(0x6959FCF4)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\projdefs.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\portable.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\deprecated_definitions.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\portable\GCC\ARM_CM33_NTZ\non_secure\portmacro.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\mpu_wrappers.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\task.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\list.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\croutine.h)(0x69323445)
+F (../Middlewares/Third_Party/FreeRTOS/Source/event_groups.c)(0x69323445)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-covered-switch-default -Wno-unreachable-code-break -I ../Core/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32U5xx/Include -I ../Drivers/CMSIS/Include -I ../Middlewares/Third_Party/FreeRTOS/Source/include/ -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM33_NTZ/non_secure/ -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/ -I ../Middlewares/Third_Party/CMSIS/RTOS2/Include/-I./RTE/_FINALLY_12.17_LED_CONTROL-ID:/keil/ARM/CMSIS/5.8.0/CMSIS/Core/Include-ID:/keil/Keil/STM32U5xx_DFP/2.1.0/Drivers/CMSIS/Device/ST/STM32U5xx/Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32U575xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32U575xx-o finally_12.17_led_control/event_groups.o -MD)
+I (D:\keil\ARM\ARMCLANG\include\stdlib.h)(0x603507D0)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\FreeRTOS.h)(0x69323445)
+I (D:\keil\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+I (D:\keil\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\Core\Inc\FreeRTOSConfig.h)(0x6959FCF4)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\projdefs.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\portable.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\deprecated_definitions.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\portable\GCC\ARM_CM33_NTZ\non_secure\portmacro.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\mpu_wrappers.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\task.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\list.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\timers.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\event_groups.h)(0x69323445)
+F (../Middlewares/Third_Party/FreeRTOS/Source/list.c)(0x69323445)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-covered-switch-default -Wno-unreachable-code-break -I ../Core/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32U5xx/Include -I ../Drivers/CMSIS/Include -I ../Middlewares/Third_Party/FreeRTOS/Source/include/ -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM33_NTZ/non_secure/ -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/ -I ../Middlewares/Third_Party/CMSIS/RTOS2/Include/-I./RTE/_FINALLY_12.17_LED_CONTROL-ID:/keil/ARM/CMSIS/5.8.0/CMSIS/Core/Include-ID:/keil/Keil/STM32U5xx_DFP/2.1.0/Drivers/CMSIS/Device/ST/STM32U5xx/Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32U575xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32U575xx-o finally_12.17_led_control/list.o -MD)
+I (D:\keil\ARM\ARMCLANG\include\stdlib.h)(0x603507D0)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\FreeRTOS.h)(0x69323445)
+I (D:\keil\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+I (D:\keil\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\Core\Inc\FreeRTOSConfig.h)(0x6959FCF4)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\projdefs.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\portable.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\deprecated_definitions.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\portable\GCC\ARM_CM33_NTZ\non_secure\portmacro.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\mpu_wrappers.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\list.h)(0x69323445)
+F (../Middlewares/Third_Party/FreeRTOS/Source/queue.c)(0x69323445)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-covered-switch-default -Wno-unreachable-code-break -I ../Core/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32U5xx/Include -I ../Drivers/CMSIS/Include -I ../Middlewares/Third_Party/FreeRTOS/Source/include/ -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM33_NTZ/non_secure/ -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/ -I ../Middlewares/Third_Party/CMSIS/RTOS2/Include/-I./RTE/_FINALLY_12.17_LED_CONTROL-ID:/keil/ARM/CMSIS/5.8.0/CMSIS/Core/Include-ID:/keil/Keil/STM32U5xx_DFP/2.1.0/Drivers/CMSIS/Device/ST/STM32U5xx/Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32U575xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32U575xx-o finally_12.17_led_control/queue.o -MD)
+I (D:\keil\ARM\ARMCLANG\include\stdlib.h)(0x603507D0)
+I (D:\keil\ARM\ARMCLANG\include\string.h)(0x603507D0)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\FreeRTOS.h)(0x69323445)
+I (D:\keil\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+I (D:\keil\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\Core\Inc\FreeRTOSConfig.h)(0x6959FCF4)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\projdefs.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\portable.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\deprecated_definitions.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\portable\GCC\ARM_CM33_NTZ\non_secure\portmacro.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\mpu_wrappers.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\task.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\list.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\queue.h)(0x69323445)
+F (../Middlewares/Third_Party/FreeRTOS/Source/stream_buffer.c)(0x69323445)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-covered-switch-default -Wno-unreachable-code-break -I ../Core/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32U5xx/Include -I ../Drivers/CMSIS/Include -I ../Middlewares/Third_Party/FreeRTOS/Source/include/ -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM33_NTZ/non_secure/ -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/ -I ../Middlewares/Third_Party/CMSIS/RTOS2/Include/-I./RTE/_FINALLY_12.17_LED_CONTROL-ID:/keil/ARM/CMSIS/5.8.0/CMSIS/Core/Include-ID:/keil/Keil/STM32U5xx_DFP/2.1.0/Drivers/CMSIS/Device/ST/STM32U5xx/Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32U575xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32U575xx-o finally_12.17_led_control/stream_buffer.o -MD)
+I (D:\keil\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (D:\keil\ARM\ARMCLANG\include\string.h)(0x603507D0)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\FreeRTOS.h)(0x69323445)
+I (D:\keil\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+I (..\Core\Inc\FreeRTOSConfig.h)(0x6959FCF4)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\projdefs.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\portable.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\deprecated_definitions.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\portable\GCC\ARM_CM33_NTZ\non_secure\portmacro.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\mpu_wrappers.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\task.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\list.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\stream_buffer.h)(0x69323445)
+F (../Middlewares/Third_Party/FreeRTOS/Source/tasks.c)(0x69323445)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-covered-switch-default -Wno-unreachable-code-break -I ../Core/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32U5xx/Include -I ../Drivers/CMSIS/Include -I ../Middlewares/Third_Party/FreeRTOS/Source/include/ -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM33_NTZ/non_secure/ -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/ -I ../Middlewares/Third_Party/CMSIS/RTOS2/Include/-I./RTE/_FINALLY_12.17_LED_CONTROL-ID:/keil/ARM/CMSIS/5.8.0/CMSIS/Core/Include-ID:/keil/Keil/STM32U5xx_DFP/2.1.0/Drivers/CMSIS/Device/ST/STM32U5xx/Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32U575xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32U575xx-o finally_12.17_led_control/tasks.o -MD)
+I (D:\keil\ARM\ARMCLANG\include\stdlib.h)(0x603507D0)
+I (D:\keil\ARM\ARMCLANG\include\string.h)(0x603507D0)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\FreeRTOS.h)(0x69323445)
+I (D:\keil\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+I (D:\keil\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\Core\Inc\FreeRTOSConfig.h)(0x6959FCF4)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\projdefs.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\portable.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\deprecated_definitions.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\portable\GCC\ARM_CM33_NTZ\non_secure\portmacro.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\mpu_wrappers.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\task.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\list.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\timers.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\stack_macros.h)(0x69323445)
+F (../Middlewares/Third_Party/FreeRTOS/Source/timers.c)(0x69323445)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-covered-switch-default -Wno-unreachable-code-break -I ../Core/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32U5xx/Include -I ../Drivers/CMSIS/Include -I ../Middlewares/Third_Party/FreeRTOS/Source/include/ -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM33_NTZ/non_secure/ -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/ -I ../Middlewares/Third_Party/CMSIS/RTOS2/Include/-I./RTE/_FINALLY_12.17_LED_CONTROL-ID:/keil/ARM/CMSIS/5.8.0/CMSIS/Core/Include-ID:/keil/Keil/STM32U5xx_DFP/2.1.0/Drivers/CMSIS/Device/ST/STM32U5xx/Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32U575xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32U575xx-o finally_12.17_led_control/timers.o -MD)
+I (D:\keil\ARM\ARMCLANG\include\stdlib.h)(0x603507D0)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\FreeRTOS.h)(0x69323445)
+I (D:\keil\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+I (D:\keil\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\Core\Inc\FreeRTOSConfig.h)(0x6959FCF4)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\projdefs.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\portable.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\deprecated_definitions.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\portable\GCC\ARM_CM33_NTZ\non_secure\portmacro.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\mpu_wrappers.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\task.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\list.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\queue.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\timers.h)(0x69323445)
+F (../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM33_NTZ/non_secure/port.c)(0x69323445)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-covered-switch-default -Wno-unreachable-code-break -I ../Core/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32U5xx/Include -I ../Drivers/CMSIS/Include -I ../Middlewares/Third_Party/FreeRTOS/Source/include/ -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM33_NTZ/non_secure/ -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/ -I ../Middlewares/Third_Party/CMSIS/RTOS2/Include/-I./RTE/_FINALLY_12.17_LED_CONTROL-ID:/keil/ARM/CMSIS/5.8.0/CMSIS/Core/Include-ID:/keil/Keil/STM32U5xx_DFP/2.1.0/Drivers/CMSIS/Device/ST/STM32U5xx/Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32U575xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32U575xx-o finally_12.17_led_control/port.o -MD)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\FreeRTOS.h)(0x69323445)
+I (D:\keil\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+I (D:\keil\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\Core\Inc\FreeRTOSConfig.h)(0x6959FCF4)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\projdefs.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\portable.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\deprecated_definitions.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\portable\GCC\ARM_CM33_NTZ\non_secure\portmacro.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\mpu_wrappers.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\task.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\list.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\portable\GCC\ARM_CM33_NTZ\non_secure\portasm.h)(0x69323445)
+F (../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM33_NTZ/non_secure/portasm.c)(0x69323445)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-covered-switch-default -Wno-unreachable-code-break -I ../Core/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32U5xx/Include -I ../Drivers/CMSIS/Include -I ../Middlewares/Third_Party/FreeRTOS/Source/include/ -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM33_NTZ/non_secure/ -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/ -I ../Middlewares/Third_Party/CMSIS/RTOS2/Include/-I./RTE/_FINALLY_12.17_LED_CONTROL-ID:/keil/ARM/CMSIS/5.8.0/CMSIS/Core/Include-ID:/keil/Keil/STM32U5xx_DFP/2.1.0/Drivers/CMSIS/Device/ST/STM32U5xx/Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32U575xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32U575xx-o finally_12.17_led_control/portasm.o -MD)
+I (D:\keil\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\portable\GCC\ARM_CM33_NTZ\non_secure\portasm.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\FreeRTOS.h)(0x69323445)
+I (D:\keil\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+I (..\Core\Inc\FreeRTOSConfig.h)(0x6959FCF4)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\projdefs.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\portable.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\deprecated_definitions.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\portable\GCC\ARM_CM33_NTZ\non_secure\portmacro.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\mpu_wrappers.h)(0x69323445)
+F (../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c)(0x69323445)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-covered-switch-default -Wno-unreachable-code-break -I ../Core/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32U5xx/Include -I ../Drivers/CMSIS/Include -I ../Middlewares/Third_Party/FreeRTOS/Source/include/ -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM33_NTZ/non_secure/ -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/ -I ../Middlewares/Third_Party/CMSIS/RTOS2/Include/-I./RTE/_FINALLY_12.17_LED_CONTROL-ID:/keil/ARM/CMSIS/5.8.0/CMSIS/Core/Include-ID:/keil/Keil/STM32U5xx_DFP/2.1.0/Drivers/CMSIS/Device/ST/STM32U5xx/Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32U575xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32U575xx-o finally_12.17_led_control/cmsis_os2.o -MD)
+I (D:\keil\ARM\ARMCLANG\include\string.h)(0x603507D0)
+I (..\Middlewares\Third_Party\CMSIS\RTOS2\Include\cmsis_os2.h)(0x69323444)
+I (D:\keil\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (D:\keil\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+I (..\Drivers\CMSIS\Include\cmsis_compiler.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_armclang.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (D:\keil\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\FreeRTOS.h)(0x69323445)
+I (..\Core\Inc\FreeRTOSConfig.h)(0x6959FCF4)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\projdefs.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\portable.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\deprecated_definitions.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\portable\GCC\ARM_CM33_NTZ\non_secure\portmacro.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\mpu_wrappers.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\task.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\list.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\event_groups.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\timers.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\semphr.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\queue.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\CMSIS_RTOS_V2\freertos_mpool.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\CMSIS_RTOS_V2\freertos_os2.h)(0x69323445)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\stm32u5xx.h)(0x691AC261)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\stm32u575xx.h)(0x691AC261)
+I (..\Drivers\CMSIS\Include\core_cm33.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\cmsis_version.h)(0x691AC264)
+I (..\Drivers\CMSIS\Include\mpu_armv8.h)(0x691AC264)
+I (..\Drivers\CMSIS\Device\ST\STM32U5xx\Include\system_stm32u5xx.h)(0x691AC261)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal.h)(0x691AC264)
+I (..\Core\Inc\stm32u5xx_hal_conf.h)(0x695DFB8D)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_rcc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_def.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x691AC264)
+I (D:\keil\ARM\ARMCLANG\include\math.h)(0x603507CA)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_rcc_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_gpio.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_gpio_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_icache.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_dma.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_dma_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_cortex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_adc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_ll_adc.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_adc_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_flash.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_flash_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_i2c.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_i2c_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_pwr.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_pwr_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_tim.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_tim_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_uart.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_uart_ex.h)(0x691AC264)
+I (..\Drivers\STM32U5xx_HAL_Driver\Inc\stm32u5xx_hal_exti.h)(0x691AC264)
+F (../Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.c)(0x69323445)(-xc -std=c11 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-covered-switch-default -Wno-unreachable-code-break -I ../Core/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc -I ../Drivers/STM32U5xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32U5xx/Include -I ../Drivers/CMSIS/Include -I ../Middlewares/Third_Party/FreeRTOS/Source/include/ -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM33_NTZ/non_secure/ -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/ -I ../Middlewares/Third_Party/CMSIS/RTOS2/Include/-I./RTE/_FINALLY_12.17_LED_CONTROL-ID:/keil/ARM/CMSIS/5.8.0/CMSIS/Core/Include-ID:/keil/Keil/STM32U5xx_DFP/2.1.0/Drivers/CMSIS/Device/ST/STM32U5xx/Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32U575xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32U575xx-o finally_12.17_led_control/heap_4.o -MD)
+I (D:\keil\ARM\ARMCLANG\include\stdlib.h)(0x603507D0)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\FreeRTOS.h)(0x69323445)
+I (D:\keil\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+I (D:\keil\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\Core\Inc\FreeRTOSConfig.h)(0x6959FCF4)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\projdefs.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\portable.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\deprecated_definitions.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\portable\GCC\ARM_CM33_NTZ\non_secure\portmacro.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\mpu_wrappers.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\task.h)(0x69323445)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\list.h)(0x69323445)
